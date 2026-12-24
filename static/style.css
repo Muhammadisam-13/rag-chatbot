@@ -1,0 +1,13 @@
+body { font-family: system-ui, sans-serif; background: #f4f6f8; margin: 0; }
+main { max-width: 640px; margin: 0 auto; padding: 16px; display: flex; flex-direction: column; height: 100vh; box-sizing: border-box; }
+h1 { margin: 0; }
+.note { color: #555; font-size: 14px; }
+#log { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+.msg { padding: 10px 14px; border-radius: 12px; max-width: 85%; white-space: pre-wrap; }
+.user { align-self: flex-end; background: #1565c0; color: #fff; }
+.bot { align-self: flex-start; background: #fff; border: 1px solid #ddd; }
+small { display: block; margin-top: 6px; color: #666; }
+form { display: flex; gap: 8px; padding-top: 12px; }
+input { flex: 1; padding: 10px; border: 1px solid #bbb; border-radius: 8px; }
+button { padding: 10px 18px; border: 0; border-radius: 8px; background: #1565c0; color: #fff; }
+button:disabled { opacity: .5; }
